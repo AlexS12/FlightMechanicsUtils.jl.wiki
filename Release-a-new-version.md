@@ -4,7 +4,7 @@
   * Ensure that it contains new features, bugs, enhancements...
   * Update the version number to match the one in `project.toml`
 * Create a PR and tag it with `changelog skip` label.
-* Once it is merged, comment the PR with
+* Once it is merged, comment the last commit with:
 ```
 @JuliaRegistrator register branch=main
 
